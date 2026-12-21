@@ -18,6 +18,7 @@ namespace QLSach_ASM5
 
         private class SachHienThi
         {
+            // heh
             public string MaSach { get; set; } = "";
             public string TenSach { get; set; } = "";
             public int NamXB { get; set; }
